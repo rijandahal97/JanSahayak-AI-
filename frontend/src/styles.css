@@ -1,0 +1,71 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,Arial,sans-serif;background:#F8FAFC;color:#0F172A;font-size:14px;line-height:1.4}
+a{text-decoration:none;color:inherit}
+button{font-family:inherit;cursor:pointer}
+.slate{color:#475569}.muted{color:#94A3B8}.center{text-align:center}.tiny{font-size:12px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:700;font-size:20px}
+.logo i{width:36px;height:36px;border-radius:10px;background:#2563EB;color:#fff;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:20px}
+.logo.white{color:#fff}.logo i.inv{background:#fff;color:#2563EB;width:44px;height:44px;font-size:24px;border-radius:12px}
+.topnav{height:72px;background:#fff;border-bottom:1px solid #E2E8F0;display:flex;align-items:center;padding:0 48px}
+.navlinks{display:flex;gap:28px;margin-left:96px;height:72px}
+.navlinks a{font-size:15px;font-weight:500;color:#475569;display:flex;align-items:center;border-bottom:3px solid transparent;margin-top:3px}
+.navlinks a.active{color:#2563EB;font-weight:600;border-bottom-color:#2563EB}
+.right{margin-left:auto;display:flex;align-items:center;gap:14px;font-weight:600;font-size:14px}
+.avatar{width:36px;height:36px;border-radius:50%;background:#EFF6FF;color:#2563EB;font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center}
+.container{padding:32px 48px 48px;max-width:1440px;margin:0 auto}
+.head{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:28px}
+h1{font-size:30px;font-weight:700;letter-spacing:-.3px}.sub{color:#475569;font-size:15px;margin-top:6px}
+h2{font-size:18px;font-weight:700}h3{font-size:15px;font-weight:700}
+.card{background:#fff;border:1px solid #E2E8F0;border-radius:14px}.pad{padding:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;padding:0 22px;border-radius:10px;font-weight:600;font-size:15px;border:1px solid transparent;background:#fff}
+.btn.primary{background:#2563EB;color:#fff}.btn.primary:disabled{opacity:.6;cursor:not-allowed}
+.btn.outline{border-color:#E2E8F0;color:#0F172A}.btn.sm{height:36px;font-size:13px;padding:0 14px}
+.btn.full{width:100%}.btn.tall{height:52px;font-size:16px}
+.badge{display:inline-block;padding:4px 12px;border-radius:999px;font-size:12px;font-weight:600}
+.b-green{background:#DCFCE7;color:#15803D}.b-grey{background:#F1F5F9;color:#475569}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-bottom:28px}
+.stat,.kpi{display:flex;align-items:center;gap:20px;padding:22px}
+.stat .ic,.kpi .ic{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center}
+.n{font-size:30px;font-weight:700;line-height:1}.l{color:#475569;margin-top:6px;font-size:13px}
+.empty{display:flex;flex-direction:column;align-items:center;gap:10px;padding:56px 24px;text-align:center}
+.field{margin-bottom:20px}.field>label{display:block;font-size:13px;font-weight:500;margin-bottom:8px}
+.input{width:100%;height:46px;border:1px solid #CBD5E1;border-radius:10px;padding:0 16px;font-size:15px;font-family:inherit;background:#fff;color:#0F172A}
+.input:focus{outline:2px solid #BFDBFE;border-color:#2563EB}
+.error-box{background:#FEE2E2;border:1px solid #FCA5A5;color:#B91C1C;border-radius:10px;padding:12px 16px;font-size:13px;margin-bottom:16px}
+.ok-box{background:#DCFCE7;border:1px solid #86EFAC;color:#15803D;border-radius:10px;padding:12px 16px;font-size:13px}
+/* login */
+.login-wrap{display:flex;min-height:100vh}
+.login-left{width:50%;background:linear-gradient(135deg,#1D4ED8,#2563EB 60%,#0EA5E9);padding:72px 80px;color:#fff;display:flex;flex-direction:column;justify-content:space-between}
+.login-left h1{font-size:46px;line-height:1.2;letter-spacing:-.5px}
+.login-left p{font-size:18px;opacity:.9;margin-top:24px;max-width:440px;line-height:1.55}
+.login-left ul{list-style:none;margin-top:40px;display:flex;flex-direction:column;gap:22px}
+.login-left li{display:flex;align-items:center;gap:16px;font-size:16px;font-weight:500}
+.tick{width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center}
+.login-left small{opacity:.7;font-size:13px}
+.login-right{width:50%;display:flex;align-items:center;justify-content:center;background:#fff;padding:32px}
+.login-form{width:440px}.big{font-size:34px;font-weight:700;letter-spacing:-.4px}.lead{font-size:16px;margin-top:8px}
+.segment{display:flex;background:#F1F5F9;border-radius:12px;padding:4px;margin:32px 0 28px}
+.segment button{flex:1;height:40px;border:1px solid transparent;border-radius:9px;background:transparent;font-weight:500;color:#475569;font-size:15px}
+.segment button.on{background:#fff;border-color:#E2E8F0;color:#0F172A;font-weight:600}
+.small-note{font-size:13px;margin-top:28px}
+/* sidebar shell */
+.shell{display:flex;min-height:100vh}
+.side{width:240px;background:#0F172A;padding:24px 12px;flex:none}
+.side .logo{color:#fff;font-size:17px;padding:0 12px;margin-bottom:28px}
+.side small{display:block;color:#94A3B8;font-size:11px;font-weight:600;letter-spacing:.6px;padding:0 12px;margin-bottom:12px}
+.side a{display:flex;align-items:center;gap:12px;height:44px;border-radius:10px;padding:0 20px;color:#CBD5E1;font-weight:500;font-size:14px;margin-bottom:8px;position:relative}
+.side a.active{background:#1E293B;color:#fff;font-weight:600}
+.side a.active:before{content:"";position:absolute;left:-12px;top:10px;width:4px;height:24px;border-radius:2px;background:#2563EB}
+.main{flex:1;min-width:0}
+.topbar{height:72px;background:#fff;border-bottom:1px solid #E2E8F0;display:flex;align-items:center;padding:0 32px}
+.search{width:360px;height:40px;background:#F1F5F9;border-radius:10px;display:flex;align-items:center;gap:10px;padding:0 16px;color:#94A3B8;font-size:14px}
+.content{padding:32px}
+/* tables + forms */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.table{width:100%;border-collapse:collapse;margin:16px 0 8px}
+.table th{text-align:left;font-size:11px;letter-spacing:.4px;color:#94A3B8;padding:10px 8px;background:#F8FAFC}
+.table td{padding:12px 8px;border-bottom:1px solid #E2E8F0;vertical-align:middle}
+.mini-form{display:flex;flex-direction:column;gap:12px;margin-top:20px;padding-top:20px;border-top:1px solid #E2E8F0}
+@media(max-width:1100px){.grid4{grid-template-columns:1fr 1fr}.two-col{grid-template-columns:1fr}.login-left{display:none}.login-right{width:100%}}
+
+.two-fields{display:grid;grid-template-columns:1fr 1fr;gap:16px}
