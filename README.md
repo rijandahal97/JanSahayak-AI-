@@ -58,3 +58,21 @@ npm run dev
 
 
 Citizens create their own accounts from the Register tab. Change these demo passwords before any real deployment.
+
+## First-time setup after cloning
+Needs .NET 10 SDK, Node.js (LTS) and SQL Server Express.
+
+1. In backend/JanSahayak.Api/appsettings.json, change the server name Rijan\\SQLEXPRESS to your own.
+2. In backend/JanSahayak.Api, set your own secrets and run:
+
+       dotnet user-secrets set "Jwt:Key" "<random text, at least 32 characters>"
+       dotnet user-secrets set "Seed:AdminPassword" "<admin password>"
+       dotnet user-secrets set "Seed:StaffPassword" "<staff password>"
+       dotnet user-secrets set "Email:User" "<sender Gmail>"
+       dotnet user-secrets set "Email:AppPassword" "<Gmail App Password>"
+       dotnet run
+
+3. In frontend, run npm install and npm run dev, then open http://localhost:5173
+
+Admin: admin@jansahayak.local, Staff: staff@jansahayak.local (passwords from step 2).
+Email settings are needed only for Forgot password.
